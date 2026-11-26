@@ -1,5 +1,7 @@
 # WebBloom
 
+> **Ready to deploy — 26 November 2026.** Fixed, tested and waiting to be installed on the VPS.
+
 The WebBloom agency website: websites for Instagram shops.
 
 A static site (HTML, CSS, JavaScript) in the `publish` folder. No build step.
